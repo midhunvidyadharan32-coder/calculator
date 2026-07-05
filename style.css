@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.calculator {
+    width: 320px;
+    background-color: #0f172a;
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Display styles */
+.display {
+    background-color: #1e293b;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.previous-operand {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    min-height: 24px;
+    margin-bottom: 5px;
+}
+
+.current-operand {
+    color: #ffffff;
+    font-size: 2.5rem;
+    font-weight: 500;
+    overflow: hidden;
+}
+
+/* Button Grid styles */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    outline: none;
+    background-color: #334155;
+    color: #ffffff;
+    font-size: 1.4rem;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.1s ease;
+}
+
+.btn:active {
+    transform: scale(0.95);
+    filter: brightness(0.9);
+}
+
+/* Specific button colors */
+.btn.operator {
+    background-color: #f97316;
+    color: #ffffff;
+}
+
+.btn.utility {
+    background-color: #64748b;
+    color: #ffffff;
+}
+
+.btn.equal {
+    background-color: #10b981;
+    color: #ffffff;
+    border-radius: 30px;
+}
+
+/* Layout tweaks */
+.zero {
+    grid-column: span 2;
+    border-radius: 30px;
+    text-align: left;
+    padding-left: 25px;
+}
